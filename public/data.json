@@ -1,0 +1,74 @@
+[
+  {
+    "serviceId": 1,
+    "serviceName": "Winter Coat Fitting for Dogs",
+    "providerName": "PawCare Studio",
+    "providerEmail": "info@pawcare.com",
+    "price": 25,
+    "rating": 4.9,
+    "slotsAvailable": 4,
+    "description": "Custom coat fitting and warm outfit options to keep your dog comfortable in the cold.",
+    "image": "https://i.ibb.co.com/Ng2PhNbt/dog-coat-image-final.png",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 2,
+    "serviceName": "Paw Balm & Skin Protection",
+    "providerName": "HappyPaws Clinic",
+    "providerEmail": "hello@happypaws.com",
+    "price": 15,
+    "rating": 4.8,
+    "slotsAvailable": 6,
+    "description": "Protect your pet’s paws from frost and dry skin with our natural paw balm service.",
+    "image": "https://i.ibb.co.com/4wgf2jtj/f1e63d8c-37ad-4e70-9e06-fabb3ae9ada5.jpg",
+    "category": "Health Care"
+  },
+  {
+    "serviceId": 3,
+    "serviceName": "Warm Bath & Grooming Session",
+    "providerName": "Furry Spa",
+    "providerEmail": "contact@furryspa.com",
+    "price": 40,
+    "rating": 4.7,
+    "slotsAvailable": 3,
+    "description": "Give your pet a soothing warm bath and professional grooming to stay clean and comfy.",
+    "image": "https://i.ibb.co.com/wh4qTCMW/person-applying-paw-balm-dogs-600nw-2554697145.webp",
+    "category": "Grooming"
+  },
+  {
+    "serviceId": 4,
+    "serviceName": "Pet Winter Accessories",
+    "providerName": "CozyTail Boutique",
+    "providerEmail": "support@cozytail.com",
+    "price": 20,
+    "rating": 4.6,
+    "slotsAvailable": 5,
+    "description": "Trendy hats, scarves, and booties to keep your pets stylish and warm all season long.",
+    "image": "https://i.ibb.co.com/s9QynCfR/portrait-cute-warmly-dressed-pug-600nw-2259186827.webp",
+    "category": "Clothing"
+  },
+  {
+    "serviceId": 5,
+    "serviceName": "Winter Health Check-up",
+    "providerName": "VetCare Plus",
+    "providerEmail": "info@vetcareplus.com",
+    "price": 35,
+    "rating": 5.0,
+    "slotsAvailable": 7,
+    "description": "Comprehensive winter check-up to ensure your pet’s immunity and comfort in cold weather.",
+    "image": "https://i.ibb.co.com/20VWQqxc/vet-doing-routine-examination-1.jpg",
+    "category": "Health Care"
+  },
+  {
+    "serviceId": 6,
+    "serviceName": "Heated Pet Bed Customization",
+    "providerName": "SnuggleNest Workshop",
+    "providerEmail": "custom@snugglenest.com",
+    "price": 50,
+    "rating": 4.9,
+    "slotsAvailable": 2,
+    "description": "Design your pet’s heated bed with soft fabrics and safe thermal control for cozy sleep.",
+    "image": "https://i.ibb.co.com/WpFHCMXz/KH-Heated-thermo-snuggle-cup-bomber-pet-bed.png",
+    "category": "Comfort"
+  }
+]
